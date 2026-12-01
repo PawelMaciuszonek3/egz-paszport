@@ -1,0 +1,4 @@
+﻿Zdający: Paweł Maciuszonek, PESEL 00000000000
+System operacyjny: Windows 11
+Środowiska programistyczne: Visual Studio Code
+Języki programowania: Python 3.13 (konsola), Python 3.13 + Tkinter + Pillow (desktop)
